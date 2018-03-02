@@ -1,2 +1,3 @@
 
 **GitHub** – это сервис на основе Git. Является удобным и популярным инструментом управления версиями и включает систему отслеживания ошибок.
+![](https://www.google.ru/search?newwindow=1&biw=1366&bih=637&tbm=isch&sa=1&ei=yWGZWqrzNMKzswGPtLbABQ&q=github&oq=git&gs_l=psy-ab.3.0.0l10.1782806.1783581.0.1786323.3.3.0.0.0.0.73.177.3.3.0....0...1c.1.64.psy-ab..0.3.176...0i67k1.0.gBjGwbI7q_M#imgrc=aT_9wMC0Natg4M:)
